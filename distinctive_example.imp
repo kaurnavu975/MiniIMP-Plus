@@ -1,0 +1,7 @@
+input n;
+
+assert n > 0;
+
+result := n * 2;
+
+print result;

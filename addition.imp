@@ -1,0 +1,4 @@
+input m;
+input n;
+result := m + n;
+print result;

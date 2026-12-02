@@ -1,0 +1,3 @@
+input n;
+result := n / 2;
+print result;
